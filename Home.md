@@ -6,6 +6,6 @@ The FTable class add only few functionalities in order to be easily maintain whe
 
 Documentation
 
-* The [Concept] page explains how the improved table works.
-* The [Tutorial] will show you how to use the library.
-* The [Developer Guide] describes how to configure your environment to compile and modify the library.
+* The [Concept](Concept) page explains how the improved table works.
+* The [Tutorial](Tutorial) will show you how to use the library.
+* The [Developer Guide](DeveloperGuide) describes how to configure your environment to compile and modify the library.
